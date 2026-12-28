@@ -1,0 +1,18 @@
+{
+  "name": "starter",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": { "$className": "ReplicatedStorage", "ShortsKit": { "$path": "../studio/ReplicatedStorage" } },
+    "ServerStorage": { "$className": "ServerStorage", "ShortsKit": { "$path": "../studio/ServerStorage" } },
+    "ServerScriptService": { "$className": "ServerScriptService", "$path": "../studio/ServerScriptService" },
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": { "StreamingEnabled": false },
+      "World": { "$className": "Folder", "Places": { "$className": "Folder" } },
+      "Cast": { "$className": "Folder" }
+    },
+    "StarterGui": { "$className": "StarterGui", "$properties": { "ScreenOrientation": "Portrait" } },
+    "Players": { "$className": "Players", "$properties": { "CharacterAutoLoads": false } },
+    "SoundService": { "$className": "SoundService", "$properties": { "RespectFilteringEnabled": true } }
+  }
+}

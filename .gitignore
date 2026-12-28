@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.lock
+# media and working files stay on the PC (too big for GitHub)
+outbox/
+tools/
+*.mp4
+*.mov
+*.webm
+*.wav

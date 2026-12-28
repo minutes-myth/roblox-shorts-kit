@@ -1,0 +1,12 @@
+{
+  "name": "My Channel",
+  "voice": "",
+  "fish_model": "s2.1-pro-free",
+  "seconds": [45, 100],
+  "words_per_minute": 196,
+  "watermark": "",
+  "subscribe": "assets/subscribe.png",
+  "music": "assets/music/sneaky_snitch.mp3",
+  "music_credit": "Music: Sneaky Snitch Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+  "tags": ["roblox", "storytime"]
+}

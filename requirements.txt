@@ -1,0 +1,6 @@
+numpy==2.5.5
+pillow==12.2.0
+requests==2.31.0
+faster-whisper==1.2.1
+opencv-python-headless==5.1.0.95
+yt-dlp==2026.10.26
